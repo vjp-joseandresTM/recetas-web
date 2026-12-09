@@ -1,3 +1,4 @@
 Colores: blanco y verde
 Fondo: crema claro
 OF
+Banner: imagen de portada pendiente
